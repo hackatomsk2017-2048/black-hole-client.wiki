@@ -1,4 +1,4 @@
 # Wiki  
 
-Правила игры
-Code style
+Правила игры  
+Code style  
